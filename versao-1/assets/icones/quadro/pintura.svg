@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-74 -74 404 404">
+<!-- Phosphor Icons (MIT) · LICENCA.txt -->
+<defs>
+
+
+
+<linearGradient id="metal" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.45" stop-color="#fff"/><stop offset="1" stop-color="#9addff"/></linearGradient>
+<linearGradient id="ouro" x2="0" y2="1"><stop offset="0" stop-color="#ffcb49"/><stop offset="0.55" stop-color="#ff9212"/><stop offset="1" stop-color="#ff4800"/></linearGradient>
+</defs>
+<path fill="#0e3db4" d="M-74-74h404v404H-74z"/>
+<g transform="translate(0 -18) rotate(-13 128 128)" fill="url(#metal)"><g fill="url(#metal)"><path d="M232,84H212V64a20,20,0,0,0-20-20H52A20,20,0,0,0,32,64V84H16a12,12,0,0,0,0,24H32v20a20,20,0,0,0,20,20H192a20,20,0,0,0,20-20V108h16V155L130.5,182.8A20.09,20.09,0,0,0,116,202v30a12,12,0,0,0,24,0V205.05l97.5-27.85A20.09,20.09,0,0,0,252,158V104A20,20,0,0,0,232,84Zm-44,40H56V68H188Z"/></g>
+<g fill="url(#ouro)"><path d="M208,64v64a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V64a8,8,0,0,1,8-8H200A8,8,0,0,1,208,64Z"/></g>
+<g transform="translate(128 227) rotate(90) scale(0.315 1.4583) translate(-128 -128)" fill="url(#ouro)"><path d="M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128Z"/></g></g>
+</svg>

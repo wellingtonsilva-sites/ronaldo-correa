@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-74 -74 404 404">
+<!-- Phosphor Icons (MIT) · LICENCA.txt -->
+<defs>
+
+
+
+<linearGradient id="metal" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.45" stop-color="#fff"/><stop offset="1" stop-color="#9addff"/></linearGradient>
+<linearGradient id="ouro" x2="0" y2="1"><stop offset="0" stop-color="#ffcb49"/><stop offset="0.55" stop-color="#ff9212"/><stop offset="1" stop-color="#ff4800"/></linearGradient>
+</defs>
+<path fill="#0e3db4" d="M-74-74h404v404H-74z"/>
+<g fill="url(#metal)"><g transform="translate(-15 -2) scale(.92 1)" fill="url(#metal)" stroke="#fff" stroke-width="4"><path d="M200,40V224H168V32h24A8,8,0,0,1,200,40Z" fill="url(#ouro)"/><path d="M232,216H208V40a16,16,0,0,0-16-16H64A16,16,0,0,0,48,40V216H24a8,8,0,0,0,0,16H232a8,8,0,0,0,0-16Zm-40,0H176V40h16ZM64,40h96V216H64Zm80,92a12,12,0,1,1-12-12A12,12,0,0,1,144,132Z"/></g>
+<g transform="translate(92 94) scale(.68)" fill="url(#ouro)" stroke="#081f4c" stroke-width="24" stroke-linejoin="round" paint-order="stroke"><path d="M216.57,39.43A80,80,0,0,0,83.91,120.78L28.69,176A15.86,15.86,0,0,0,24,187.31V216a16,16,0,0,0,16,16H72a8,8,0,0,0,8-8V208H96a8,8,0,0,0,8-8V184h16a8,8,0,0,0,5.66-2.34l9.56-9.57A79.73,79.73,0,0,0,160,176h.1A80,80,0,0,0,216.57,39.43ZM180,92a16,16,0,1,1,16-16A16,16,0,0,1,180,92Z"/></g></g>
+</svg>

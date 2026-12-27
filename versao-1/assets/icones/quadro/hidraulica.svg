@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-74 -74 404 404">
+<!-- Phosphor Icons (MIT) · LICENCA.txt -->
+<defs>
+
+
+
+<linearGradient id="metal" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.45" stop-color="#fff"/><stop offset="1" stop-color="#9addff"/></linearGradient>
+<linearGradient id="ouro" x2="0" y2="1"><stop offset="0" stop-color="#ffcb49"/><stop offset="0.55" stop-color="#ff9212"/><stop offset="1" stop-color="#ff4800"/></linearGradient>
+</defs>
+<path fill="#0e3db4" d="M-74-74h404v404H-74z"/>
+<g fill="url(#metal)"><g transform="translate(263 55) scale(-1 .54)" fill="url(#metal)"><path d="M232,104H208V56h24a8,8,0,0,0,0-16H205.83A16,16,0,0,0,192,32H176a16,16,0,0,0-13.83,8H144A104.11,104.11,0,0,0,40,144v18.16A16,16,0,0,0,32,176v16a16,16,0,0,0,8,13.84V232a8,8,0,0,0,16,0V208h48v24a8,8,0,0,0,16,0V205.84A16,16,0,0,0,128,192V176a16,16,0,0,0-8-13.84V144a24,24,0,0,1,24-24h18.17A16,16,0,0,0,176,128h16a16,16,0,0,0,13.83-8H232a8,8,0,0,0,0-16ZM112,192H48V176h64Zm64-80V48h16v63.8c0,.07,0,.13,0,.2Z"/></g>
+<g transform="translate(41 98) rotate(90) scale(0.36 1.0417) translate(-128 -128)" fill="url(#metal)"><path d="M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128Z"/></g>
+<g transform="translate(120 72) rotate(90) scale(0.33 1.1667) translate(-128 -128)" fill="url(#metal)"><path d="M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128Z"/></g>
+<g transform="translate(120 33) scale(0.595 1.0417) translate(-128 -128)" fill="url(#ouro)"><path d="M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128Z"/></g>
+<g transform="translate(120 26) rotate(90) scale(0.14 1.625) translate(-128 -128)" fill="url(#ouro)"><path d="M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128Z"/></g>
+<g transform="translate(183 154) scale(0.425 0.875) translate(-128 -128)" fill="url(#metal)"><path d="M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128Z"/></g>
+<g transform="translate(136 169) scale(.37)" fill="url(#ouro)"><path d="M174,47.75a254.19,254.19,0,0,0-41.45-38.3,8,8,0,0,0-9.18,0A254.19,254.19,0,0,0,82,47.75C54.51,79.32,40,112.6,40,144a88,88,0,0,0,176,0C216,112.6,201.49,79.32,174,47.75Zm9.85,105.59a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68Z"/></g></g>
+</svg>

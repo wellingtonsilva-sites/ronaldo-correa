@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ronaldo Corrêa | Escolha a versão do site</title>
+  <!-- Página de apresentação das propostas. Quando o Ronaldo escolher,
+       publique só a pasta da versão escolhida na raiz do domínio. -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="versao-1/favicon-rfc.png" type="image/png" sizes="96x96">
+  <style>
+    @font-face { font-family: Hanken; src: url(versao-1/assets/fonts/hanken.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+    @font-face { font-family: Archivo; src: url(versao-2/assets/fonts/archivo.woff2) format("woff2"); font-weight: 400 900; font-stretch: 62% 125%; font-display: swap; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; }
+    body { min-height: 100svh; display: grid; place-items: center; padding: 3rem 1.25rem; background: #e8edf5; color: #071d4a; font: 1.0625rem/1.55 Hanken, system-ui, sans-serif; }
+    main { width: min(100%, 66rem); }
+    h1 { font-size: clamp(1.9rem, 1.4rem + 2vw, 2.75rem); font-weight: 750; line-height: 1.1; letter-spacing: -.028em; }
+    .lead { max-width: 58ch; margin-top: .9rem; color: #44526e; }
+    ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2.25rem; padding: 0; list-style: none; }
+    a.card { display: flex; flex-direction: column; height: 100%; overflow: hidden; color: inherit; text-decoration: none; box-shadow: 0 24px 50px -28px rgb(0 0 0 / .5); transition: transform .2s; }
+    a.card:hover { transform: translateY(-4px); }
+    a:focus-visible { outline: 3px solid #0b57c4; outline-offset: 4px; }
+    .card > img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; }
+    .texto { display: flex; flex: 1; flex-direction: column; gap: .5rem; padding: 1.6rem 1.75rem 1.75rem; }
+    a.card.v1 { border-radius: 5px; background: #101b34; color: #fff; }
+    a.card.v2 { border-radius: 3px; background: #141413; color: #fff; font-family: Archivo, system-ui, sans-serif; }
+    strong { font-size: 1.5rem; line-height: 1.2; }
+    .v1 strong { font-weight: 750; letter-spacing: -.02em; }
+    .v2 strong { font-weight: 800; font-stretch: 112%; }
+    .v1 .desc { color: #c8d4ea; }
+    .v2 .desc { color: #c9c7c0; }
+    .icones { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); max-width: 28rem; gap: clamp(4px, .75vw, 10px); margin-top: auto; padding: .7rem 0 .45rem; }
+    .icones img { display: block; width: 100%; height: auto; }
+    .go { font-weight: 700; }
+    .v1 .go { color: #ffab32; }
+    .v2 .go { color: #ffc60a; }
+    @media (max-width: 44rem) { ul { grid-template-columns: minmax(0, 1fr); } }
+    @media (prefers-reduced-motion: reduce) { a.card { transition: none; } a.card:hover { transform: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Ronaldo Corrêa</h1>
+    <p class="lead">Compare as propostas para o site de pinturas e reparos. Cada uma inclui a página inicial, oito serviços e quatro cidades.</p>
+    <ul>
+      <li>
+        <a class="card v1" href="versao-1/">
+          <img src="versao-1/assets/compartilhar-rfc.png" width="1200" height="630" alt="">
+          <span class="texto">
+            <strong>Versão 1 · RFC Pinturas</strong>
+            <span class="desc">A marca do cartão de visita em azul e laranja, com pintura em andamento na capa e fotos dos serviços nas páginas internas.</span>
+            <span class="icones" aria-hidden="true">
+              <img src="versao-1/assets/icones/quadro/pintura.svg" width="48" height="48" alt="">
+              <img src="versao-1/assets/icones/quadro/hidraulica.svg" width="48" height="48" alt="">
+              <img src="versao-1/assets/icones/quadro/eletrica.svg" width="48" height="48" alt="">
+              <img src="versao-1/assets/icones/quadro/instalacoes.svg" width="48" height="48" alt="">
+              <img src="versao-1/assets/icones/quadro/montagem-de-moveis.svg" width="48" height="48" alt="">
+              <img src="versao-1/assets/icones/quadro/portas-e-fechaduras.svg" width="48" height="48" alt="">
+              <img src="versao-1/assets/icones/quadro/pequenas-reformas.svg" width="48" height="48" alt="">
+              <img src="versao-1/assets/icones/quadro/infiltracao-e-mofo.svg" width="48" height="48" alt="">
+            </span>
+            <span class="go">Ver versão 1 →</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="card v2" href="versao-2/">
+          <img src="versao-2/assets/compartilhar.png" width="1200" height="630" alt="">
+          <span class="texto">
+            <strong>Versão 2 · Preto e amarelo</strong>
+            <span class="desc">Preto e amarelo, com foto grande na capa e telefone em destaque. Tem planta da casa para tocar no cômodo com problema e um pedido que escreve a mensagem do WhatsApp.</span>
+            <span class="icones" aria-hidden="true">
+              <img src="versao-2/assets/icones/pintura.svg" width="48" height="48" alt="">
+              <img src="versao-2/assets/icones/hidraulica.svg" width="48" height="48" alt="">
+              <img src="versao-2/assets/icones/eletrica.svg" width="48" height="48" alt="">
+              <img src="versao-2/assets/icones/instalacoes.svg" width="48" height="48" alt="">
+              <img src="versao-2/assets/icones/montagem-de-moveis.svg" width="48" height="48" alt="">
+              <img src="versao-2/assets/icones/portas-e-fechaduras.svg" width="48" height="48" alt="">
+              <img src="versao-2/assets/icones/pequenas-reformas.svg" width="48" height="48" alt="">
+              <img src="versao-2/assets/icones/infiltracao-e-mofo.svg" width="48" height="48" alt="">
+            </span>
+            <span class="go">Ver versão 2 →</span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </main>
+<script>
+// Só para abrir o site com dois cliques no computador: ali a pasta não abre o index.html sozinha.
+if (location.protocol === 'file:') {
+  document.querySelectorAll('a[href]').forEach((a) => {
+    if (a.protocol === 'file:' && a.pathname.endsWith('/')) a.pathname += 'index.html';
+  });
+}
+</script>
+</body>
+</html>
