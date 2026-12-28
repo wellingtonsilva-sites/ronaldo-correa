@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wellingtonsilva-sites.github.io/ronaldo-correa/versao-3/sitemap.xml
